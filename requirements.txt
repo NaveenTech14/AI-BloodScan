@@ -1,0 +1,9 @@
+torch
+flask
+numpy
+streamlit
+requests
+pillow
+flask-cors
+scikit-learn==1.5.1
+opencv-python
